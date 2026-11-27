@@ -1,5 +1,6 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1795776827
-jugador.gd::GDScript::5268491879264844116::1795776767::0::1::::<>CharacterBody2D<><>0<>0<><>::
+::res://::1795779590
+jugador.gd::GDScript::5268491879264844116::1795778472::0::1::::<>CharacterBody2D<><>0<>0<><>::
 laboratorio.gd::GDScript::3654659325036003283::1795776767::0::1::::<>Node2D<><>0<>0<><>::
-laboratorio.tscn::PackedScene::2162856874245154041::1795776767::0::1::::<><><>0<>0<><>::uid://bsclx8ep36ohv::::res://laboratorio.gd<>uid://chcdj58yiq3e3::::res://jugador.gd
+laboratorio.tscn::PackedScene::2162856874245154041::1795778517::0::1::::<><><>0<>0<><>::uid://bsclx8ep36ohv::::res://laboratorio.gd<>uid://chcdj58yiq3e3::::res://jugador.gd
+README.md::TextFile::-1::1795779027::0::1::::<><><>0<>0<><>::
